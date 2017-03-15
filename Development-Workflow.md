@@ -17,7 +17,7 @@
 
    If you can’t see the above, then add the remote;
 
-   `git remote add origin [https://github.com/johnnymast/myio.git]`
+   `git remote add origin https://github.com/johnnymast/myio.git`
 
 3. Create a feature branch in which to place changes.
 
