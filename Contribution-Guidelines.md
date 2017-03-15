@@ -34,7 +34,8 @@ Fork-Branch Git Workflow
 
 
    `git checkout -b <new branch name>`
-   Example; `git checkout -b setup-general-layout`
+
+    Example; `git checkout -b setup-general-layout`
 
 5. Make changes and commit to the branch
    When you are done with changes, you will add your new changes files with `git add` and commit with `git commit`
