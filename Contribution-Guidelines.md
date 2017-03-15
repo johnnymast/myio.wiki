@@ -6,6 +6,7 @@ Fork-Branch Git Workflow
 2. Clone the repository to your local system.
 
 	`git clone [https://github.com/stevepop/myio.git]`
+
    Make sure you are cloning your forked repository not the original one!
 
 3. Add a git remote to the original repository. When cloning your forked branch, GIT will add a remote called
@@ -15,7 +16,9 @@ Fork-Branch Git Workflow
 
 	`git remote add upstream [https://github.com/johnnymast/myio.git]`
 
+
 	Make sure you run `git remote -v` to confirm that you can see both remotes; `git remote -v
+
 `	origin	https://github.com/stevepop/myio (fetch)`
 `	origin	https://github.com/stevepop/myio (push)`
 `	upstream	https://github.com/johnnymast/myio (fetch)`
@@ -24,6 +27,7 @@ Fork-Branch Git Workflow
 4. Create a feature branch in which to place changes
    When you want to start working, you will need to create a new feature branch named appropriately so other
    devs can understand what you are working on.  To create a new branch and check it out; 
+
 
    `git checkout -b <new branch name>`
    Example; `git checkout -b setup-general-layout`
@@ -42,13 +46,17 @@ Fork-Branch Git Workflow
 8. Submitting a Pull request 
    First fetch from upstream to obtain changes that have been made to the main repository and merge with your own
    master branch
+
 	`git fetch upstream` `git checkout master`
 	`git merge upstream/master`  if there were any new commits, rebase your development branch.
 	`git checkout newfeature`
 	`git rebase master`
-	 Open a pull request from the new branch to the original repo. (img)
+	 Open a pull request from the new branch to the original repo.  
+   [[ pull_request_page.png ]]
+
    Ensure that you select a reviewer from the right navigation before submitting or else your Pull request
    will be declined automatically by Github.
+
    [[ pull_request.png ]]
 	
 9. Cleanup after your pull request is merged
@@ -60,14 +68,17 @@ Fork-Branch Git Workflow
 	`git branch -d <branch name>`
 
    Then update the master branch in your forked repository.
+
 	`git push origin master` 
 
    You can then push the deletion of the feature branch the Github repository.
+
 	`git push --delete origin <branch name>` 
 
 10. Keep your forked branch in Sync
     Your forked branch does not automatically sync with the original repository so you will need to update
     regularly.
+
     `git pull upstream master`
     `git push origin master`
 
