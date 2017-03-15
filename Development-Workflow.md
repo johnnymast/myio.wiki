@@ -33,8 +33,9 @@
 4. Make changes and commit to the branch. When you are done with changes, you will add your new changes files with 
    `git add` and commit with `git commit`
 
-5. Push the branch to Github
-	One you have finished with the feature, you push your changes;
+5. Push the branch to the Github repository.
+
+   Once you have finished with the feature, you push your changes;
 
 	`git push origin new-feature-branch` 
 	
