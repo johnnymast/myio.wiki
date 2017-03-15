@@ -1,5 +1,5 @@
 MyIO Project Wiki
 
-#### For Contributors
+#### For Non-core Contributors
 
 [Contribution Guidelines](Contribution-Guidelines)
