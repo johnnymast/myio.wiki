@@ -88,5 +88,6 @@ Fork-Branch Git Workflow
     regularly.
 
     `git pull upstream master`
+
     `git push origin master`
 	
