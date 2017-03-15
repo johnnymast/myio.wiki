@@ -1,7 +1,8 @@
 # Development Workflow For Core Devs
 
 1.  Clone the repository to your local system
-	[https://github.com/johnnymast/myio.git]
+
+    'git clone https://github.com/johnnymast/myio.git`
 
 2. Make sure the remote repository is pointing to the correct origin if not, add origin to the repository. Git
    should do this automatically when you clone the repo.
@@ -9,7 +10,9 @@
    Make sure you run `git remote -v` to confirm that you can see the remote branch
 
    `git remote -v`
+
    `origin https://github.com/johnnymast/myio (fetch)`
+
    `origin https://github.com/johnnymast/myio (push)`
 
    If you can’t see the above, then add the remote;
@@ -19,8 +22,7 @@
 3. Create a feature branch in which to place changes.
 
    When you want to start working, you will need to create a new feature branch
-   named appropriately so other Devs
-   can understand what you are working on.  To create a new branch and check it
+   named appropriately so other Devs can understand what you are working on.  To create a new branch and check it
    out;
 
    `git checkout -b <new branch name>`
@@ -28,8 +30,7 @@
    Example; 
    `git checkout -b setup-general-layout`
 
-4. Make changes and commit to the branch
-   When you are done with changes, you will add your new changes files with 
+4. Make changes and commit to the branch. When you are done with changes, you will add your new changes files with 
    `git add` and commit with `git commit`
 
 5. Push the branch to Github
@@ -53,13 +54,15 @@
 7. Cleanup after your pull request is merged.
    `git pull origin master`
 
-   This pulls the changes from the repository’s master branch  to your local cloned repository. If you are happy with the changes, you can then proceed to delete the feature branch.
+   This pulls the changes from the repository’s master branch  to your local cloned repository. If you are happy 
+   with the changes, you can then proceed to delete the feature branch.
    
 	`git branch -d <branch name>`
 	
-	Then update the master branch in your local repository.
+   Then update the master branch in your local repository.
 
 	`git push origin master`
 
-	You can then push the deletion of the feature branch the Github repository.
+   You can then push the deletion of the feature branch the Github repository.
+
 	`git push --delete origin <branch name>`
