@@ -1,7 +1,7 @@
 Fork-Branch Git Workflow
 1.  Fork the repository
 	[https://github.com/johnnymast/myio.git]
-	(img)
+	[[ fork_repo.png ]]
 
 2. Clone the repository to your local system
 	`git clone [https://github.com/stevepop/myio.git]`
