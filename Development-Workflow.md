@@ -4,13 +4,14 @@
 1.  Clone the repository to your local system
 	[https://github.com/johnnymast/myio.git]
 
-3. Make sure the remote repository is pointing to the correct origin if not, add origin to the repository. Git
+2. Make sure the remote repository is pointing to the correct origin if not, add origin to the repository. Git
    should do this automatically when you clone the repo.
 	
    Make sure you run `git remote -v` to confirm that you can see the remote branch
 
    `git remote -v
    `origin https://github.com/johnnymast/myio (fetch)`
+
    `origin https://github.com/johnnymast/myio (push)`
 
    If you can’t see the above, then add the remote;
@@ -42,7 +43,9 @@
   and merge into your feature branch.
 
 	`git fetch origin` `git checkout master`
+
 	 `git pull origin master` `git checkout <your feature branch>`
+
 	`git merge master`  Open a pull request  to the original repo. (img)
 	
    Ensure that you select a reviewer from the right navigation before submitting or else your Pull request will be
