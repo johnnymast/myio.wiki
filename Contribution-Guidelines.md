@@ -60,6 +60,8 @@ Fork-Branch Git Workflow
 	 Open a pull request from the new branch to the original repo.  
    [[ pull_request_page.png ]]
 
+   [[ fork_details.png ]]
+
    Ensure that you select a reviewer from the right navigation before submitting or else your Pull request
    will be declined automatically by Github.
 
@@ -87,8 +89,4 @@ Fork-Branch Git Workflow
 
     `git pull upstream master`
     `git push origin master`
-
-
-
-
 	
