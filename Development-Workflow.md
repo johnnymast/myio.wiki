@@ -54,8 +54,11 @@
 
 7. Open a pull request  to the original repo.
 	
-   Ensure that you select a reviewer from the right navigation before submitting
-   or else your Pull request will be declined automatically by Github.
+   Go to the Github page and click on the `New pull request` button. The base branch must be on the left while you
+   feature branch should be on the right. Ensure that there are no conflict messages before proceeding. Also
+   ensure that you select a reviewer from the right navigation before submitting or else your Pull Request will be
+   declined automatically by Github. It will also be helpful if you can add a label as a visual aid when reviewing 
+   a list of PRs.
 	
 8. Cleanup after your pull request is merged.
 
