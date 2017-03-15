@@ -16,13 +16,14 @@ Fork-Branch Git Workflow
 
 	`git remote add upstream [https://github.com/johnnymast/myio.git]`
 
+	Make sure you run `git remote -v` to confirm that you can see both remotes; 
 
-	Make sure you run `git remote -v` to confirm that you can see both remotes; `git remote -v
-
-`	origin	https://github.com/stevepop/myio (fetch)`
-`	origin	https://github.com/stevepop/myio (push)`
-`	upstream	https://github.com/johnnymast/myio (fetch)`
-`	upstream	https://github.com/johnnymast/myio (push)`
+      ` sites/myio [new-design*» git remote -v`
+       `origin	https://github.com/stevepop/myio (fetch)`
+       `origin	https://github.com/stevepop/myio (push)`
+       `upstream	https://github.com/johnnymast/myio (fetch)`
+       `upstream	https://github.com/johnnymast/myio (push)`
+  
 
 4. Create a feature branch in which to place changes
    When you want to start working, you will need to create a new feature branch named appropriately so other
