@@ -43,16 +43,22 @@
    First fetch from master branch (or main repo branch to be determined) to obtain changes that have been made and merge into your feature branch.
 
 	`git fetch origin`
+
 	`git checkout master`
+
 	`git pull origin master`
+
 	`git checkout <your feature branch>`
+
 	`git merge master`
-	`Open a pull request  to the original repo.`
+
+7. Open a pull request  to the original repo.
 	
    Ensure that you select a reviewer from the right navigation before submitting
    or else your Pull request will be declined automatically by Github.
 	
-7. Cleanup after your pull request is merged.
+8. Cleanup after your pull request is merged.
+
    `git pull origin master`
 
    This pulls the changes from the repository’s master branch  to your local cloned repository. If you are happy 
