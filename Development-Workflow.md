@@ -2,7 +2,7 @@
 
 1.  Clone the repository to your local system
 
-    'git clone https://github.com/johnnymast/myio.git`
+    `git clone https://github.com/johnnymast/myio.git`
 
 2. Make sure the remote repository is pointing to the correct origin if not, add origin to the repository. Git
    should do this automatically when you clone the repo.
