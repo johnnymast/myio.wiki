@@ -9,9 +9,8 @@
 	
    Make sure you run `git remote -v` to confirm that you can see the remote branch
 
-   `git remote -v
+   `git remote -v`
    `origin https://github.com/johnnymast/myio (fetch)`
-
    `origin https://github.com/johnnymast/myio (push)`
 
    If you can’t see the above, then add the remote;
