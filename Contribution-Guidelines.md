@@ -19,6 +19,7 @@ Fork-Branch Git Workflow
 	Make sure you run `git remote -v` to confirm that you can see both remotes; 
 
       ` sites/myio [new-design*» git remote -v`
+
        `origin	https://github.com/stevepop/myio (fetch)`
        `origin	https://github.com/stevepop/myio (push)`
        `upstream	https://github.com/johnnymast/myio (fetch)`
