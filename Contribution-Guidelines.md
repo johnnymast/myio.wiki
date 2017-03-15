@@ -10,7 +10,9 @@ Fork-Branch Git Workflow
    Make sure you are cloning your forked repository not the original one!
 
 3. Add a git remote to the original repository. When cloning your forked branch, GIT will add a remote called
-   *origin* which points to your forked branch. You need to add another remote to connect to the original
+   *origin* which points to your forked branch. 
+   
+   You need to add another remote to connect to the original
    repository. This is necessary for you to be able to keep your local branch in sync with the original repository
     branch.
 
