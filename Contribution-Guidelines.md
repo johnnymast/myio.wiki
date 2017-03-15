@@ -45,9 +45,10 @@ Fork-Branch Git Workflow
 	Note that you are at this point pushing this changes to the origin remote, which is your own forked remote
         branch.
 
-8. Submitting a Pull request 
+8. **Submitting a Pull request **
+   
    First fetch from upstream to obtain changes that have been made to the main repository and merge with your own
-   master branch
+   master branch.
 
 	`git fetch upstream` `git checkout master`
 	`git merge upstream/master`  if there were any new commits, rebase your development branch.
@@ -77,7 +78,7 @@ Fork-Branch Git Workflow
 
 	`git push --delete origin <branch name>` 
 
-10. Keep your forked branch in Sync
+10. **Keep your forked branch in Sync**
     Your forked branch does not automatically sync with the original repository so you will need to update
     regularly.
 
