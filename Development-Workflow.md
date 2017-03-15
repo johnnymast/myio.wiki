@@ -11,7 +11,6 @@
 
    `git remote -v
    `origin https://github.com/johnnymast/myio (fetch)`
-
    `origin https://github.com/johnnymast/myio (push)`
 
    If you can’t see the above, then add the remote;
