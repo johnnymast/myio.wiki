@@ -1,6 +1,6 @@
-MyIO Project Wiki
+# MyIO Project Wiki
 
-## For Core Contributors
+### For Core Contributors
 
 [Development Workflow](Development-Workflow)
 
