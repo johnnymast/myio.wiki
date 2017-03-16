@@ -1,4 +1,4 @@
-# MyIO Project Wiki
+# Contribution Guidelines
 
 ### For Core Contributors
 
