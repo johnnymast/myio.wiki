@@ -2,7 +2,7 @@ MyIO Project Wiki
 
 #### For Core Contributors
 
-[Development Workflow] (Development-Workflow)
+[Contribution Guidelines](Contribution-Guidelines
 
 
 #### For Non-core Contributors
